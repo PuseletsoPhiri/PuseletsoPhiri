@@ -9,7 +9,7 @@ Information Technology graduate based in Pretoria, South Africa, who completed t
 - 💻 Foundational programming knowledge across **Python, C#, Java, PHP, C++**, plus front-end work in **HTML, CSS, JavaScript**
 - 📊 Comfortable working with data and databases — MySQL, Microsoft Access, Excel for analysis and reporting
 - 🤖 Completed NextWork's AI Beginner Roadmap projects: a landing page shipped with v0 and Vercel, a calendar automation workflow in n8n, and a multi-agent blog writing crew with CrewAI, then built my own IT ticket triage system with CrewAI as a self-directed challenge
-- 🌐 Completed [NextWork](https://www.nextwork.org) cloud projects on S3 website hosting, IAM access control, VPC networking (subnets, peering, Flow Logs, and accessing S3 from a VPC), databases with Aurora and DynamoDB, and security with AWS KMS and Secrets Manager
+- 🌐 Completed [NextWork](https://www.nextwork.org) cloud projects on S3 website hosting, IAM access control, VPC networking (subnets, peering, Flow Logs, accessing S3 from a VPC, and VPC endpoints), databases with Aurora and DynamoDB, and security with AWS KMS, Secrets Manager, and a security monitoring system
 - 🔄 Continuing through NextWork's AWS Cloud Practitioner Roadmap
 - 🤝 Collaborative team player — contributed front-end work to *NeuroGrade*, a 12-member Agile group project building an AI-powered grading system
 
@@ -20,10 +20,10 @@ Information Technology graduate based in Pretoria, South Africa, who completed t
 
 🤖 **[NextWork AI Projects](https://github.com/PuseletsoPhiri/nextwork-ai-projects)** — three beginner AI projects: an e-commerce landing page generated with v0 and deployed on Vercel, an n8n workflow that books Google Calendar events from a chat message, and a CrewAI multi-agent crew (Researcher, Writer, Editor, plus a Social Media Manager) that writes blog posts and social content.
 
-☁️ **[NextWork Cloud Projects](https://github.com/PuseletsoPhiri/nextwork-cloud-projects)** — hands-on AWS projects from NextWork's AWS Cloud Practitioner Roadmap: S3 website hosting, IAM access control, an eight-part VPC series covering subnets, traffic flow and security, peering, Flow Logs, and accessing S3 from a VPC, database projects with Aurora and DynamoDB, and security projects on encryption with AWS KMS and securing secrets with Secret Manager.
+☁️ **[NextWork Cloud Projects](https://github.com/PuseletsoPhiri/nextwork-cloud-projects)** — hands-on AWS projects from NextWork's AWS Cloud Practitioner Roadmap: S3 website hosting, IAM access control, a nine-part VPC series covering subnets, traffic flow and security, peering, Flow Logs, accessing S3 from a VPC, and VPC endpoints, database projects with Aurora and DynamoDB, and security projects on encryption with AWS KMS, secrets management with Secrets Manager, and a security monitoring system.
 
 ## Technical Skills
-**Cloud:** AWS (IAM, EC2, VPC with peering and Flow Logs, ECS/Fargate, RDS, Aurora, DynamoDB, S3, CloudFront, CloudWatch, Route 53, ACM, Lambda, KMS, Secret Manager)
+**Cloud:** AWS (IAM, EC2, VPC with peering, Flow Logs, and endpoints, ECS/Fargate, RDS, Aurora, DynamoDB, S3, CloudFront, CloudWatch, Route 53, ACM, Lambda, KMS, Secrets Manager)
 **AI & Automation:** n8n, CrewAI, v0, Vercel, Google Gemini API, prompt writing
 **Programming:** Python, C# (.NET), Java, PHP, C++
 **Web:** HTML, CSS, JavaScript
