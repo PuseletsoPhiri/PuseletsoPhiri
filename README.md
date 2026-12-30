@@ -10,7 +10,7 @@ Information Technology graduate based in Pretoria, South Africa, who completed t
 - 📊 Comfortable working with data and databases — MySQL, Microsoft Access, Excel for analysis and reporting
 - 🤖 Completed NextWork's AI Beginner Roadmap projects: a landing page shipped with v0 and Vercel, a calendar automation workflow in n8n, and a multi-agent blog writing crew with CrewAI, then built my own IT ticket triage system with CrewAI as a self-directed challenge
 - 🌐 Completed [NextWork](https://www.nextwork.org) cloud projects on S3 website hosting, IAM access control, VPC networking (subnets, peering, Flow Logs, accessing S3 from a VPC, and VPC endpoints), databases with Aurora and DynamoDB, security with AWS KMS, Secrets Manager, and a security monitoring system, and a three-tier web app with CloudFront, Lambda, and API Gateway
-- 🔄 Continuing through NextWork's AWS Cloud Practitioner Roadmap
+- ✅ Completed 22 of the 24 projects on NextWork's AWS Cloud Practitioner Roadmap, skipping two that needed an account setup I already had or a paid plan upgrade
 - 🤝 Collaborative team player — contributed front-end work to *NeuroGrade*, a 12-member Agile group project building an AI-powered grading system
 
 ## Featured Projects
